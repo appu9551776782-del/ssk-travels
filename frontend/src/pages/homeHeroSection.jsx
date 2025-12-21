@@ -1,5 +1,5 @@
 import React from "react";
-import mainImg from "../assets/mainImg/SSK-Travels-Logo-Black.png";
+import mainImg from "../assets/mainImg/blackImg.png";
 import bgImg from '../assets/mainImg/SSKmain.jpeg'
 import { stats, services } from "./data";
 import { Phone, Car, Sparkles, ArrowRight, Rainbow } from "lucide-react";
